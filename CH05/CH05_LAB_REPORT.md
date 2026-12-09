@@ -33,7 +33,6 @@ Bad hash -> collisions: 8 longest chain: 4
 ## Reflection Questions
 
 1. **Explain a hash table to someone who has never programmed.**
-
    You hand over your coat and get a numbered ticket. Later, the ticket tells them exactly where your coat is so they don't search the whole room. The rule that turns you into a number is the hash function.Because you already know the spot to check, you grab your coat right away instead of walking down every rack.
 
 2. **Chapter 5 says lookups are fast "on average." When is that not true, and what makes it go wrong?**
