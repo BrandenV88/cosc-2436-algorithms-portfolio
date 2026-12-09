@@ -143,12 +143,12 @@ root
 
 1. **Explain recursion to someone who has never programmed.**
 
-   Think of Russian nesting dolls. You open a box into a smaller box and then a smaller box until you reach your goal.
+   Think of Russian nesting dolls. You open a box into a smaller box and then a smaller box until you reach your goal. Once you reach the smallest piece, you work your way back out and put everything together.
 
 2. **An empty folder is a legitimate base case, not an error. Why does treating it as an error break the program?**
 
-   The loop naturally runs zero times over an empty contents list, returning 0, so you don't get a special error code.
+   The loop naturally runs zero times over an empty contents list, returning 0, so you don't get a special error code. If you stop early or throw an error on an empty folder like empty folder, you can miss valid files in the rest of the tree or crash a normal run.
 
 3. **A folder nested 10,000 levels deep would crash your code. Why?**
 
-   Because each call adds a new stack frame to memory, and Python has a limit. Depending on that limit, it will give you a recursion error when you exceed it.
+   Because each call adds a new stack frame to memory, and Python has a limit. Depending on that limit, it will give you a recursion error when you exceed it. Going that deep piles up way too many active calls at once, so the program hits its limit and stops.
