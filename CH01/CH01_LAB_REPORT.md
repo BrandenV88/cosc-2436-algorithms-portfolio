@@ -49,12 +49,12 @@ The growth chart (`search_comparison.png`) compares the two searches as the list
 
 1. **Explain binary search to someone who has never programmed.**
 
-   Binary search means opening to the middle, eliminating half, and repeating.
+   Binary search means opening to the middle, eliminating half, and repeating. Tossing out half the choices every time helps you find what you want way faster, even when you have a ton of options to look through.
 
 2. **Doubling the list adds only one step to binary search. Why does that happen?**
 
-   Each loop iteration cuts the remaining items in half, and doubling the list means only one extra cut at the start.
+   Each loop iteration cuts the remaining items in half, and doubling the list means only one extra cut at the start. In your test, going from 10 items to 1,000,000 items only went from 3 steps up to 19.
 
 3. **Where does binary search show up in real software?**
 
-   Search engines, such as looking up usernames on Facebook or searching on Google.
+   Search engines, such as looking up usernames on Facebook or searching on Google. Phone contacts and search bars that guess what you're typing can cut the list in half to pop up matches right away.
