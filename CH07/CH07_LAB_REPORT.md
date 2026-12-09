@@ -70,8 +70,8 @@ Compressed bit count:
 
 2. **Why do frequent letters get shorter codes? Use your own code table.**
 
-   **ANSWER NEEDED**
+   Giving the most common letters shorter bit codes shrinks the total size of the message because those short codes get used over and over, while rare letters like Z take extra bits only once in a while.
 
 3. **Your decoder reads a stream of bits with no separators and still gets it right. Why is there never any ambiguity?**
 
-   Think of it like a special rule for secret door codes: no letter is allowed to be the starting piece of another letter's code.
+   Think of it like a special rule for secret door codes: no letter is allowed to be the starting piece of another letter's code. The moment your bits match a valid code, you know that letter is finished and can start reading the next one right away.
