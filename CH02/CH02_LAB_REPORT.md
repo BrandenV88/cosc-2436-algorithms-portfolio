@@ -20,7 +20,7 @@ Hip-hop ranking:
 
 1. **Explain selection sort to someone who has never programmed.**
 
-   I would say it is like sorting a file cabinet or a bookshelf. Start by finding the smallest item first and move it to the front, then move on to the next smallest. You keep repeating that same step for the leftover items until everything is lined up from smallest to biggest
+   I would say it is like sorting a file cabinet or a bookshelf. Start by finding the smallest item first and move it to the front, then move on to the next smallest. You keep repeating that same step for the leftover items until everything is lined up from smallest to biggest.
 
 2. **Your list gets twice as long. Does selection sort do twice the work, or more?**
 
