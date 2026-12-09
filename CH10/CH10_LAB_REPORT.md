@@ -31,12 +31,12 @@ Huffman tree construction is a greedy algorithm that repeatedly merges the two l
 
 1. **Explain the greedy strategy to someone who has never programmed.**
 
-   Greedy means grabbing whatever looks best right now and never changing your mind.
+   Greedy means grabbing whatever looks best right now and never changing your mind. You make the best-looking choice on the spot and move on, hoping those quick choices add up to a great result.
 
 2. **Greedy was perfect for scheduling and wrong for the knapsack. What changed about the problem?**
 
-   The knapsack has a size limit, so taking the stereo blocked the better laptop plus guitar combo.
+   The knapsack has a size limit, so taking the stereo blocked the better laptop plus guitar combo. In class scheduling, picking the earliest-ending class left plenty of room for more classes, whereas the tight backpack space got wasted on one big item.
 
 3. **You already wrote a greedy algorithm in an earlier lab: building the Huffman tree in Chapter 7 repeatedly merges the two lowest-frequency nodes. Is that one exactly optimal, or an approximation?**
 
-   Huffman is exactly optimal, not an approximation.
+   Huffman is exactly optimal, not an approximation. Merging the smallest counts first always gives the shortest possible bit code without leaving better combinations behind.
