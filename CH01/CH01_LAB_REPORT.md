@@ -53,8 +53,8 @@ The growth chart (`search_comparison.png`) compares the two searches as the list
 
 2. **Doubling the list adds only one step to binary search. Why does that happen?**
 
-   Each loop iteration cuts the remaining items in half, and doubling the list means only one extra cut at the start. In your test, going from 10 items to 1,000,000 items only went from 3 steps up to 19.
+   Each loop iteration cuts the remaining items in half, and doubling the list means only one extra cut at the start. In the test results, going from 10 items to 1,000,000 items only went from 3 steps up to 19.
 
 3. **Where does binary search show up in real software?**
 
-   Search engines, such as looking up usernames on Facebook or searching on Google. Phone contacts and search bars that guess what you're typing can cut the list in half to pop up matches right away.
+   Search engines, such as looking up usernames on Facebook or searching on Google. Phone contacts and search bars that guess what you're typing can cut the list in half to find the target quicker.
