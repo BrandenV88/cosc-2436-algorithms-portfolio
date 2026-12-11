@@ -16,7 +16,7 @@ graphs, trees, shortest paths, greedy methods, dynamic programming, and
 k-nearest neighbors. My goal this semester was to understand how each
 algorithm works and to measure how it performs, not just to write code that
 runs.
-
+ 
 ## Repository Structure
 
 | Folder | Topic                                              |
